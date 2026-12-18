@@ -1,0 +1,8 @@
+# Rendered documents live in Drive, never in git.
+*.pdf
+*.docx
+.wrangler/
+node_modules/
+
+# Internal mission files (analysis, call transcript, memo): never in this public repo.
+docs/
