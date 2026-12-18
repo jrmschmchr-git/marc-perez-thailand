@@ -1,0 +1,11 @@
+// Marc Perez, Bangkok and Phuket: a static site on Cloudflare (Workers static assets).
+// Private preview on marc-perez-thailand.apphero.tech (noindex) until the SC Asset due diligence, the broker's OK and the legal review.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "marc-perez-thailand",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" },
+  "workers_dev": false,
+  "routes": [{ "pattern": "marc-perez-thailand.apphero.tech", "custom_domain": true }],
+  "preview_urls": false
+}
